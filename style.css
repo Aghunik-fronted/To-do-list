@@ -1,0 +1,80 @@
+body {
+    background-color: #1a1a2e; /* Темный фон страницы */
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+.todo-app {
+    width: 350px;
+    margin: 50px auto;
+    background: #252545; /* Цвет карточки */
+    padding: 30px;
+    border-radius: 20px;
+}
+.header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+input {
+    flex: 1;
+    background: #32325d;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    color: white;
+    outline: none;
+}
+.add-btn {
+    background: #009dff;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.add-btn:hover {
+    background-color: #ff4d4d !important;
+    transition: all 0.3s ease;
+}
+.filters {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #32325d;
+    padding-bottom: 10px;
+}
+.filters button {
+    background: none;
+    border: none;
+    color: #a0a0c0;
+    cursor: pointer;
+}
+.filters button.active {
+    color: #00f2fe;
+    border-bottom: 2px solid #00f2fe;
+}
+li {
+    background: #32325d;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+.delete-btn {
+    background: #ff4d4d33;
+    color: #ff4d4d;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
