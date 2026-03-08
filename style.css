@@ -1,12 +1,12 @@
 body {
-    background-color: #1a1a2e; /* Темный фон страницы */
+    background-color: #1a1a2e; 
     font-family: 'Segoe UI', sans-serif;
     color: white;
 }
-.todo-app {
+.todo-list {
     width: 350px;
     margin: 50px auto;
-    background: #252545; /* Цвет карточки */
+    background: #252545; 
     padding: 30px;
     border-radius: 20px;
 }
@@ -40,7 +40,7 @@ input {
     font-weight: bold;
 }
 .add-btn:hover {
-    background-color: #ff4d4d !important;
+    background-color: #0b6e29 !important;
     transition: all 0.3s ease;
 }
 .filters {
